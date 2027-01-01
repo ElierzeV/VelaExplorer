@@ -1,0 +1,15 @@
+# Compilación de Rust
+/target/
+
+# Instalador: se conserva el script (instalador/vela.iss), no el binario generado
+/instalador/Vela-Setup.exe
+
+# Símbolos y temporales
+*.pdb
+*.danado
+
+# Clon externo de uBlock (solo para regenerar listas)
+/uBlock/
+
+# Notas internas de desarrollo (solo uso propio, no se publica)
+/CLAUDE.md
