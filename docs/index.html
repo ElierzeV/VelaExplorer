@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vela — Descargar</title>
+<link rel="icon" href="vela.ico">
+<style>
+  :root{
+    --fondo:#0e1116; --tarjeta:#161b22; --borde:#2a313c;
+    --texto:#e6edf3; --tenue:#9aa6b2; --acento:#6ea8fe; --acento2:#5fd0a0;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:"Segoe UI",system-ui,-apple-system,sans-serif;
+    background:radial-gradient(1200px 600px at 50% -10%,#1b2431 0%,var(--fondo) 60%);
+    color:var(--texto);min-height:100vh;
+    display:flex;align-items:center;justify-content:center;padding:24px;
+  }
+  .tarjeta{
+    width:100%;max-width:560px;background:var(--tarjeta);
+    border:1px solid var(--borde);border-radius:18px;
+    padding:40px 36px;box-shadow:0 24px 60px rgba(0,0,0,.45);
+  }
+  .logo{
+    width:64px;height:64px;border-radius:16px;
+    background:linear-gradient(135deg,var(--acento),var(--acento2));
+    display:flex;align-items:center;justify-content:center;
+    font-size:34px;font-weight:700;color:#0e1116;margin-bottom:20px;
+  }
+  h1{font-size:30px;letter-spacing:-.5px;margin-bottom:6px}
+  .lema{color:var(--tenue);font-size:16px;line-height:1.5;margin-bottom:28px}
+  .boton{
+    display:inline-flex;align-items:center;gap:10px;
+    background:linear-gradient(135deg,var(--acento),#5a93f0);
+    color:#0b0f14;font-size:17px;font-weight:600;text-decoration:none;
+    padding:14px 26px;border-radius:12px;transition:transform .08s ease,filter .15s ease;
+  }
+  .boton:hover{filter:brightness(1.07)}
+  .boton:active{transform:translateY(1px)}
+  .meta{margin-top:14px;color:var(--tenue);font-size:13.5px}
+  .sep{height:1px;background:var(--borde);margin:28px 0}
+  h2{font-size:15px;text-transform:uppercase;letter-spacing:.6px;color:var(--tenue);margin-bottom:12px}
+  .aviso{
+    background:#1d2530;border:1px solid var(--borde);border-left:3px solid #e9a84c;
+    border-radius:10px;padding:14px 16px;font-size:14px;line-height:1.6;color:#cdd6df;
+  }
+  .aviso b{color:var(--texto)}
+  ul{list-style:none;font-size:14px;line-height:1.9;color:#cdd6df}
+  ul li::before{content:"✓";color:var(--acento2);font-weight:700;margin-right:10px}
+  footer{margin-top:28px;font-size:12.5px;color:var(--tenue);line-height:1.7}
+  footer a{color:var(--acento);text-decoration:none}
+  footer a:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+  <main class="tarjeta">
+    <div class="logo">V</div>
+    <h1>Vela</h1>
+    <p class="lema">Navegador personal y ligero para Windows, con bloqueo de anuncios integrado y grupos de pestañas al estilo Chrome.</p>
+
+    <a class="boton" href="Vela-Setup.exe" download>
+      ⬇ Descargar Vela para Windows
+    </a>
+    <div class="meta">Versión 0.1 · instalador ≈ 7,8 MB · Windows 10/11 (64 bits)</div>
+
+    <div class="sep"></div>
+
+    <h2>Al instalar</h2>
+    <div class="aviso">
+      Como la app aún no está firmada, Windows mostrará un aviso azul de <b>SmartScreen</b> al abrir el instalador.
+      No es un virus: pulsa <b>«Más información»</b> y luego <b>«Ejecutar de todas formas»</b> para continuar.
+    </div>
+
+    <div class="sep"></div>
+
+    <h2>Qué incluye</h2>
+    <ul>
+      <li>Bloqueo de anuncios y rastreadores</li>
+      <li>Grupos de pestañas con nombre, color y plegado</li>
+      <li>Bajo consumo de memoria</li>
+      <li>Instala sin permisos de administrador y trae su desinstalador</li>
+    </ul>
+
+    <footer>
+      Código fuente en <a href="https://github.com/ElierzeV/VelaExplorer">GitHub</a> · Licencia GPL-3.0
+    </footer>
+  </main>
+</body>
+</html>
